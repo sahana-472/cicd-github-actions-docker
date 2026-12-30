@@ -1,0 +1,8 @@
+
+services:
+  web:
+    image: sahana472/cicd-local-demo:latest
+    container_name: cicd-demo-container
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
