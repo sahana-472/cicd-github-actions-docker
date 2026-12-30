@@ -31,7 +31,7 @@ const server = http.createServer((req, res) => {
         </head>
         <body>
             <div class="container">
-                <h1>Welcome to My DevOps Project!</h1>
+                <h1>Welcome to My DevOps Project - Version 2!</h1>
                 <h2>CI/CD Pipeline with GitHub Actions & Docker</h2>
                 <p>Application deployed successfully using Docker.</p>
                 <p>Automated build and testing using GitHub Actions.</p>
